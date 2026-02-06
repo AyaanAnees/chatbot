@@ -1,0 +1,905 @@
+/* ============================================
+   Apple Website Replica - CSS
+   ============================================ */
+
+/* --- Reset & Base --- */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --apple-bg: #000;
+  --apple-bg-light: #f5f5f7;
+  --apple-text: #f5f5f7;
+  --apple-text-dark: #1d1d1f;
+  --apple-link: #2997ff;
+  --apple-link-dark: #06c;
+  --apple-nav-bg: rgba(29, 29, 31, 0.72);
+  --apple-gray: #86868b;
+  --apple-border: #424245;
+  --apple-footer-bg: #f5f5f7;
+  --apple-footer-text: #6e6e73;
+  --apple-footer-border: #d2d2d7;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif;
+  background: var(--apple-bg);
+  color: var(--apple-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* --- Navigation --- */
+#navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: var(--apple-nav-bg);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  height: 44px;
+  transition: background 0.3s ease;
+}
+
+.nav-container {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 0 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.nav-logo svg {
+  color: var(--apple-text);
+  display: block;
+  transition: opacity 0.3s;
+}
+
+.nav-logo:hover svg {
+  opacity: 0.7;
+}
+
+.nav-links {
+  display: flex;
+  gap: 0;
+  flex: 1;
+  justify-content: center;
+}
+
+.nav-links a {
+  font-size: 12px;
+  font-weight: 400;
+  color: var(--apple-text);
+  opacity: 0.8;
+  padding: 0 10px;
+  line-height: 44px;
+  transition: opacity 0.3s;
+  white-space: nowrap;
+}
+
+.nav-links a:hover {
+  opacity: 1;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-icon {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0 6px;
+  display: flex;
+  align-items: center;
+}
+
+.nav-icon svg {
+  color: var(--apple-text);
+  opacity: 0.8;
+  transition: opacity 0.3s;
+}
+
+.nav-icon:hover svg {
+  opacity: 1;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 18px;
+  height: 44px;
+  position: relative;
+  padding: 0;
+  margin-left: 8px;
+}
+
+.hamburger span {
+  display: block;
+  width: 17px;
+  height: 1px;
+  background: var(--apple-text);
+  position: absolute;
+  left: 0;
+  transition: all 0.3s ease;
+}
+
+.hamburger span:first-child {
+  top: 18px;
+}
+
+.hamburger span:last-child {
+  top: 25px;
+}
+
+.hamburger.active span:first-child {
+  top: 21px;
+  transform: rotate(45deg);
+}
+
+.hamburger.active span:last-child {
+  top: 21px;
+  transform: rotate(-45deg);
+}
+
+/* Mobile Menu */
+.mobile-menu {
+  display: none;
+  position: fixed;
+  top: 44px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #1d1d1f;
+  z-index: 999;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.4s ease, visibility 0.4s ease;
+  overflow-y: auto;
+}
+
+.mobile-menu.active {
+  opacity: 1;
+  visibility: visible;
+}
+
+.mobile-menu-links {
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-menu-links a {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--apple-text);
+  padding: 10px 0;
+  border-bottom: 1px solid var(--apple-border);
+  transition: color 0.3s;
+}
+
+.mobile-menu-links a:hover {
+  color: var(--apple-link);
+}
+
+/* --- Promo Banner --- */
+.promo-banner {
+  background: var(--apple-bg);
+  text-align: center;
+  padding: 12px 20px;
+  margin-top: 44px;
+  border-bottom: 1px solid var(--apple-border);
+}
+
+.promo-banner p {
+  font-size: 14px;
+  color: var(--apple-gray);
+}
+
+.promo-banner a {
+  color: var(--apple-link);
+  transition: text-decoration 0.3s;
+}
+
+.promo-banner a:hover {
+  text-decoration: underline;
+}
+
+/* --- Buttons --- */
+.btn {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 980px;
+  font-size: 17px;
+  font-weight: 400;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.btn-sm {
+  font-size: 14px;
+  padding: 6px 16px;
+}
+
+.btn-primary {
+  color: var(--apple-link);
+}
+
+.btn-primary:hover {
+  text-decoration: underline;
+}
+
+.btn-secondary {
+  color: var(--apple-link);
+}
+
+.btn-secondary:hover {
+  text-decoration: underline;
+}
+
+.btn-primary-dark {
+  color: var(--apple-link-dark);
+}
+
+.btn-primary-dark:hover {
+  text-decoration: underline;
+}
+
+.btn-secondary-dark {
+  color: var(--apple-link-dark);
+}
+
+.btn-secondary-dark:hover {
+  text-decoration: underline;
+}
+
+.hero-cta .btn,
+.product-card-cta .btn {
+  margin: 0 8px;
+  font-size: 21px;
+}
+
+.hero-cta .btn-sm,
+.product-card-cta .btn-sm {
+  font-size: 17px;
+}
+
+/* --- Hero Sections --- */
+.hero {
+  text-align: center;
+  padding-top: 56px;
+  padding-bottom: 0;
+  min-height: 580px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.hero-dark {
+  background: #000;
+  color: var(--apple-text);
+}
+
+.hero-light {
+  background: var(--apple-bg-light);
+  color: var(--apple-text-dark);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding: 40px 20px 0;
+}
+
+.hero-title {
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  line-height: 1.07;
+  margin-bottom: 6px;
+}
+
+.hero-subtitle {
+  font-size: 28px;
+  font-weight: 400;
+  margin-bottom: 18px;
+  opacity: 0.9;
+}
+
+.hero-cta {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.dark-text {
+  color: var(--apple-text-dark) !important;
+}
+
+/* Hero Images - CSS gradient placeholders */
+.hero-image {
+  width: 100%;
+  max-width: 700px;
+  height: 380px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.hero-iphone {
+  background: linear-gradient(180deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  border-radius: 36px 36px 0 0;
+  max-width: 380px;
+  height: 450px;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-iphone::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 34px;
+  background: #000;
+  border-radius: 20px;
+  z-index: 3;
+}
+
+.hero-iphone::after {
+  content: '';
+  position: absolute;
+  inset: 4px;
+  border-radius: 32px 32px 0 0;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  pointer-events: none;
+}
+
+.hero-macbook {
+  background: linear-gradient(180deg, #c9c9cc 0%, #e8e8ed 5%, #1d1d1f 5.5%, #1d1d1f 95%, #a0a0a5 95.5%);
+  border-radius: 12px 12px 0 0;
+  max-width: 680px;
+  height: 400px;
+  position: relative;
+}
+
+.hero-macbook::after {
+  content: '';
+  position: absolute;
+  bottom: -20px;
+  left: -60px;
+  right: -60px;
+  height: 20px;
+  background: linear-gradient(180deg, #b8b8bd, #a0a0a5);
+  border-radius: 0 0 10px 10px;
+}
+
+/* --- Product Grid --- */
+.product-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 0 12px 12px;
+  max-width: 100%;
+}
+
+.product-card {
+  border-radius: 0;
+  overflow: hidden;
+  text-align: center;
+  min-height: 500px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.product-card-dark {
+  background: #000;
+  color: var(--apple-text);
+}
+
+.product-card-light {
+  background: var(--apple-bg-light);
+  color: var(--apple-text-dark);
+}
+
+.product-card-content {
+  padding: 40px 20px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.product-card-title {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin-bottom: 4px;
+}
+
+.product-card-subtitle {
+  font-size: 19px;
+  font-weight: 400;
+  opacity: 0.85;
+  margin-bottom: 14px;
+}
+
+.product-card-cta {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.logo-tv {
+  font-size: 40px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #fa4f6a, #e040fb, #2979ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Product Card Images */
+.product-card-image {
+  flex: 1;
+  min-height: 300px;
+  margin-top: 20px;
+}
+
+.card-ipad {
+  background: linear-gradient(135deg, #e8e8ed 0%, #d2d2d7 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.card-ipad::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 260px;
+  height: 360px;
+  background: linear-gradient(180deg, #1d1d1f 0%, #2c2c2e 100%);
+  border-radius: 10px;
+}
+
+.card-watch {
+  background: linear-gradient(180deg, #000 0%, #1a1a2e 100%);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card-watch::before {
+  content: '';
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 180px;
+  height: 220px;
+  background: linear-gradient(180deg, #2c2c2e 0%, #3a3a3c 100%);
+  border-radius: 40px;
+  border: 3px solid #48484a;
+}
+
+.card-watch::after {
+  content: '';
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 150px;
+  height: 150px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #0a84ff, #30d158, #ff9f0a);
+}
+
+.card-airpods {
+  background: linear-gradient(180deg, #f5f5f7 0%, #e8e8ed 100%);
+  position: relative;
+}
+
+.card-airpods::before {
+  content: '';
+  position: absolute;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 200px;
+  background: #fff;
+  border-radius: 50%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.card-airpods::after {
+  content: '';
+  position: absolute;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 80px;
+  background: #e8e8ed;
+  border-radius: 50%;
+}
+
+.card-tv {
+  background: linear-gradient(180deg, #000 0%, #1d1d1f 50%, #2c1810 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.card-tv::before {
+  content: '';
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90%;
+  height: 250px;
+  background: linear-gradient(135deg, #1a0a00, #3d1c00, #1a0a00);
+  border-radius: 8px;
+}
+
+.card-macbookpro {
+  background: linear-gradient(180deg, #000 0%, #1d1d1f 100%);
+  position: relative;
+}
+
+.card-macbookpro::before {
+  content: '';
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 300px;
+  height: 200px;
+  background: linear-gradient(180deg, #2c2c2e 0%, #1d1d1f 5%, #000 5.5%, #0a2540 100%);
+  border-radius: 8px 8px 0 0;
+}
+
+.card-macbookpro::after {
+  content: '';
+  position: absolute;
+  top: 220px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 340px;
+  height: 10px;
+  background: linear-gradient(180deg, #3a3a3c, #2c2c2e);
+  border-radius: 0 0 6px 6px;
+}
+
+.card-airpodsmax {
+  background: linear-gradient(135deg, #f5f5f7, #e8e8ed);
+  position: relative;
+}
+
+.card-airpodsmax::before {
+  content: '';
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 240px;
+  background: linear-gradient(180deg, #86868b, #a1a1a6);
+  border-radius: 100px 100px 80px 80px;
+}
+
+.card-airpodsmax::after {
+  content: '';
+  position: absolute;
+  top: 0px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 160px;
+  height: 40px;
+  background: #6e6e73;
+  border-radius: 0 0 80px 80px;
+}
+
+/* --- Footer --- */
+.footer {
+  background: var(--apple-footer-bg);
+  color: var(--apple-footer-text);
+  font-size: 12px;
+  line-height: 1.33;
+}
+
+.footer-container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 16px 22px;
+}
+
+.footer-disclaimer {
+  color: var(--apple-footer-text);
+  margin-bottom: 12px;
+  font-size: 11px;
+}
+
+.footer-divider {
+  height: 1px;
+  background: var(--apple-footer-border);
+  margin: 12px 0;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+  padding: 10px 0;
+}
+
+.footer-column h4 {
+  color: var(--apple-text-dark);
+  font-size: 12px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  margin-top: 16px;
+}
+
+.footer-column h4:first-child {
+  margin-top: 0;
+}
+
+.footer-column ul {
+  margin-bottom: 4px;
+}
+
+.footer-column li {
+  margin-bottom: 4px;
+}
+
+.footer-column a {
+  color: var(--apple-footer-text);
+  transition: color 0.3s;
+  font-size: 12px;
+}
+
+.footer-column a:hover {
+  color: var(--apple-text-dark);
+}
+
+.footer-bottom {
+  padding: 8px 0;
+}
+
+.footer-bottom > p {
+  margin-bottom: 8px;
+}
+
+.footer-bottom a {
+  color: var(--apple-link-dark);
+}
+
+.footer-bottom a:hover {
+  text-decoration: underline;
+}
+
+.footer-legal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.footer-legal-links {
+  display: flex;
+  gap: 4px;
+}
+
+.footer-legal-links a {
+  color: var(--apple-footer-text);
+  padding: 0 10px;
+  border-right: 1px solid var(--apple-footer-border);
+}
+
+.footer-legal-links a:last-child {
+  border-right: none;
+}
+
+.footer-legal-links a:hover {
+  color: var(--apple-text-dark);
+  text-decoration: none;
+}
+
+.footer-locale {
+  color: var(--apple-footer-text);
+}
+
+/* --- Animations --- */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-in {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+.hero-content,
+.product-card-content {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.hero-content.visible,
+.product-card-content.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --- Responsive --- */
+@media (max-width: 1068px) {
+  .hero-title {
+    font-size: 48px;
+  }
+
+  .hero-subtitle {
+    font-size: 24px;
+  }
+
+  .product-card-title {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 834px) {
+  .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 0 8px 8px;
+  }
+
+  .hero {
+    min-height: 480px;
+    margin-bottom: 10px;
+  }
+
+  .hero-title {
+    font-size: 40px;
+  }
+
+  .hero-subtitle {
+    font-size: 21px;
+  }
+
+  .hero-image {
+    height: 300px;
+  }
+
+  .hero-iphone {
+    max-width: 300px;
+    height: 350px;
+  }
+
+  .footer-columns {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .footer-column {
+    border-bottom: 1px solid var(--apple-footer-border);
+    padding-bottom: 8px;
+  }
+
+  .footer-column h4 {
+    cursor: pointer;
+    padding: 10px 0;
+    margin: 0;
+    position: relative;
+  }
+
+  .footer-column h4::after {
+    content: '+';
+    position: absolute;
+    right: 0;
+    font-weight: 300;
+    font-size: 18px;
+    color: var(--apple-footer-text);
+  }
+
+  .footer-column ul {
+    display: none;
+    padding-bottom: 8px;
+  }
+
+  .footer-column.open ul {
+    display: block;
+  }
+
+  .footer-column.open h4::after {
+    content: '−';
+  }
+
+  .footer-legal {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-legal-links {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 32px;
+  }
+
+  .hero-subtitle {
+    font-size: 17px;
+  }
+
+  .hero-cta .btn {
+    font-size: 17px;
+  }
+
+  .product-card-title {
+    font-size: 26px;
+  }
+
+  .product-card-subtitle {
+    font-size: 16px;
+  }
+
+  .promo-banner p {
+    font-size: 12px;
+  }
+}

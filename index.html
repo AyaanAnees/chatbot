@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apple</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <svg viewBox="0 0 17 48" width="14" height="44">
+          <path d="M15.5 24.0833C15.5 28.9375 12.3333 33.4583 8.5 33.4583C4.66667 33.4583 1.5 28.9375 1.5 24.0833C1.5 19.2292 4.66667 14.7083 8.5 14.7083C12.3333 14.7083 15.5 19.2292 15.5 24.0833Z" fill="currentColor"/>
+          <path d="M8.5 14.7083C8.5 14.7083 11.1667 11.0833 11.1667 8.91667C11.1667 6.75 9.83333 5.41667 8.5 5.41667C7.16667 5.41667 5.83333 6.75 5.83333 8.91667C5.83333 11.0833 8.5 14.7083 8.5 14.7083Z" fill="currentColor"/>
+        </svg>
+      </a>
+      <div class="nav-links">
+        <a href="#store">Store</a>
+        <a href="#mac">Mac</a>
+        <a href="#ipad">iPad</a>
+        <a href="#iphone">iPhone</a>
+        <a href="#watch">Watch</a>
+        <a href="#airpods">AirPods</a>
+        <a href="#tv">TV & Home</a>
+        <a href="#entertainment">Entertainment</a>
+        <a href="#accessories">Accessories</a>
+        <a href="#support">Support</a>
+      </div>
+      <div class="nav-icons">
+        <button class="nav-icon search-btn" aria-label="Search">
+          <svg width="15" height="44" viewBox="0 0 15 44">
+            <path d="M14.298 27.202l-3.87-3.87c.701-.929 1.122-2.081 1.122-3.332 0-3.038-2.462-5.5-5.5-5.5S.55 16.962.55 20s2.462 5.5 5.5 5.5c1.251 0 2.403-.421 3.332-1.122l3.87 3.87a.749.749 0 001.046 0 .749.749 0 000-1.046zM1.55 20c0-2.486 2.014-4.5 4.5-4.5s4.5 2.014 4.5 4.5-2.014 4.5-4.5 4.5-4.5-2.014-4.5-4.5z" fill="currentColor"/>
+          </svg>
+        </button>
+        <button class="nav-icon bag-btn" aria-label="Shopping Bag">
+          <svg width="14" height="44" viewBox="0 0 14 44">
+            <path d="M11.3 16.05H2.7A1.7 1.7 0 001 17.75v10.5A1.7 1.7 0 002.7 29.95h8.6a1.7 1.7 0 001.7-1.7v-10.5a1.7 1.7 0 00-1.7-1.7zM7 14.05a2.5 2.5 0 00-2.5 2.5h1a1.5 1.5 0 013 0h1A2.5 2.5 0 007 14.05z" fill="currentColor"/>
+          </svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-links">
+      <a href="#store">Store</a>
+      <a href="#mac">Mac</a>
+      <a href="#ipad">iPad</a>
+      <a href="#iphone">iPhone</a>
+      <a href="#watch">Watch</a>
+      <a href="#airpods">AirPods</a>
+      <a href="#tv">TV & Home</a>
+      <a href="#entertainment">Entertainment</a>
+      <a href="#accessories">Accessories</a>
+      <a href="#support">Support</a>
+    </div>
+  </div>
+
+  <!-- Promo Banner -->
+  <section class="promo-banner">
+    <p>Get $200–$650 in credit toward iPhone 16 when you trade in iPhone 12 or higher. <a href="#">Shop iPhone</a></p>
+  </section>
+
+  <!-- Hero Section - iPhone -->
+  <section class="hero hero-dark" id="iphone">
+    <div class="hero-content">
+      <h2 class="hero-title">iPhone 16 Pro</h2>
+      <h3 class="hero-subtitle">Hello, Apple Intelligence.</h3>
+      <div class="hero-cta">
+        <a href="#" class="btn btn-primary">Learn more</a>
+        <a href="#" class="btn btn-secondary">Buy</a>
+      </div>
+    </div>
+    <div class="hero-image hero-iphone"></div>
+  </section>
+
+  <!-- Hero Section - MacBook -->
+  <section class="hero hero-light" id="mac">
+    <div class="hero-content">
+      <h2 class="hero-title dark-text">MacBook Air</h2>
+      <h3 class="hero-subtitle dark-text">Sky-high performance with M4.</h3>
+      <div class="hero-cta">
+        <a href="#" class="btn btn-primary-dark">Learn more</a>
+        <a href="#" class="btn btn-secondary-dark">Buy</a>
+      </div>
+    </div>
+    <div class="hero-image hero-macbook"></div>
+  </section>
+
+  <!-- Product Grid -->
+  <section class="product-grid">
+    <!-- Card 1: iPad -->
+    <div class="product-card product-card-light" id="ipad">
+      <div class="product-card-content">
+        <h3 class="product-card-title dark-text">iPad Pro</h3>
+        <h4 class="product-card-subtitle dark-text">Unbelievably thin. Incredibly powerful.</h4>
+        <div class="product-card-cta">
+          <a href="#" class="btn btn-primary-dark btn-sm">Learn more</a>
+          <a href="#" class="btn btn-secondary-dark btn-sm">Buy</a>
+        </div>
+      </div>
+      <div class="product-card-image card-ipad"></div>
+    </div>
+
+    <!-- Card 2: Apple Watch -->
+    <div class="product-card product-card-dark" id="watch">
+      <div class="product-card-content">
+        <h3 class="product-card-title">Apple Watch Series 10</h3>
+        <h4 class="product-card-subtitle">Thinstant classic.</h4>
+        <div class="product-card-cta">
+          <a href="#" class="btn btn-primary btn-sm">Learn more</a>
+          <a href="#" class="btn btn-secondary btn-sm">Buy</a>
+        </div>
+      </div>
+      <div class="product-card-image card-watch"></div>
+    </div>
+
+    <!-- Card 3: AirPods -->
+    <div class="product-card product-card-light" id="airpods">
+      <div class="product-card-content">
+        <h3 class="product-card-title dark-text">AirPods Pro 2</h3>
+        <h4 class="product-card-subtitle dark-text">Adaptive Audio. Now playing.</h4>
+        <div class="product-card-cta">
+          <a href="#" class="btn btn-primary-dark btn-sm">Learn more</a>
+          <a href="#" class="btn btn-secondary-dark btn-sm">Buy</a>
+        </div>
+      </div>
+      <div class="product-card-image card-airpods"></div>
+    </div>
+
+    <!-- Card 4: Apple TV -->
+    <div class="product-card product-card-dark" id="tv">
+      <div class="product-card-content">
+        <h3 class="product-card-title">
+          <span class="logo-tv">tv+</span>
+        </h3>
+        <h4 class="product-card-subtitle">Award-winning series and films.</h4>
+        <div class="product-card-cta">
+          <a href="#" class="btn btn-primary btn-sm">Stream now</a>
+        </div>
+      </div>
+      <div class="product-card-image card-tv"></div>
+    </div>
+
+    <!-- Card 5: MacBook Pro -->
+    <div class="product-card product-card-dark">
+      <div class="product-card-content">
+        <h3 class="product-card-title">MacBook Pro</h3>
+        <h4 class="product-card-subtitle">Mind-blowing. Head-turning.</h4>
+        <div class="product-card-cta">
+          <a href="#" class="btn btn-primary btn-sm">Learn more</a>
+          <a href="#" class="btn btn-secondary btn-sm">Buy</a>
+        </div>
+      </div>
+      <div class="product-card-image card-macbookpro"></div>
+    </div>
+
+    <!-- Card 6: AirPods Max -->
+    <div class="product-card product-card-light">
+      <div class="product-card-content">
+        <h3 class="product-card-title dark-text">AirPods Max</h3>
+        <h4 class="product-card-subtitle dark-text">A striking new look and feel.</h4>
+        <div class="product-card-cta">
+          <a href="#" class="btn btn-primary-dark btn-sm">Learn more</a>
+          <a href="#" class="btn btn-secondary-dark btn-sm">Buy</a>
+        </div>
+      </div>
+      <div class="product-card-image card-airpodsmax"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <p class="footer-disclaimer">
+        1. Trade-in values will vary based on the condition, year, and configuration of your eligible trade-in device. Not all devices are eligible for credit. You must be at least 18 years old to be eligible to trade in for credit or for an Apple Gift Card. Trade-in value may be applied toward qualifying new device purchase, or added to an Apple Gift Card.
+      </p>
+      <div class="footer-divider"></div>
+      <div class="footer-columns">
+        <div class="footer-column">
+          <h4>Shop and Learn</h4>
+          <ul>
+            <li><a href="#">Store</a></li>
+            <li><a href="#">Mac</a></li>
+            <li><a href="#">iPad</a></li>
+            <li><a href="#">iPhone</a></li>
+            <li><a href="#">Watch</a></li>
+            <li><a href="#">AirPods</a></li>
+            <li><a href="#">TV & Home</a></li>
+            <li><a href="#">AirTag</a></li>
+            <li><a href="#">Accessories</a></li>
+            <li><a href="#">Gift Cards</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Apple Wallet</h4>
+          <ul>
+            <li><a href="#">Wallet</a></li>
+            <li><a href="#">Apple Card</a></li>
+            <li><a href="#">Apple Pay</a></li>
+            <li><a href="#">Apple Cash</a></li>
+          </ul>
+          <h4>Account</h4>
+          <ul>
+            <li><a href="#">Manage Your Apple ID</a></li>
+            <li><a href="#">Apple Store Account</a></li>
+            <li><a href="#">iCloud.com</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Entertainment</h4>
+          <ul>
+            <li><a href="#">Apple One</a></li>
+            <li><a href="#">Apple TV+</a></li>
+            <li><a href="#">Apple Music</a></li>
+            <li><a href="#">Apple Arcade</a></li>
+            <li><a href="#">Apple Podcasts</a></li>
+            <li><a href="#">Apple Books</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Apple Store</h4>
+          <ul>
+            <li><a href="#">Find a Store</a></li>
+            <li><a href="#">Genius Bar</a></li>
+            <li><a href="#">Today at Apple</a></li>
+            <li><a href="#">Group Reservations</a></li>
+            <li><a href="#">Apple Camp</a></li>
+            <li><a href="#">Apple Trade In</a></li>
+            <li><a href="#">Financing</a></li>
+            <li><a href="#">Carrier Deals at Apple</a></li>
+            <li><a href="#">Order Status</a></li>
+            <li><a href="#">Shopping Help</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>For Business</h4>
+          <ul>
+            <li><a href="#">Apple and Business</a></li>
+            <li><a href="#">Shop for Business</a></li>
+          </ul>
+          <h4>For Education</h4>
+          <ul>
+            <li><a href="#">Apple and Education</a></li>
+            <li><a href="#">Shop for K-12</a></li>
+            <li><a href="#">Shop for College</a></li>
+          </ul>
+          <h4>For Healthcare</h4>
+          <ul>
+            <li><a href="#">Apple in Healthcare</a></li>
+            <li><a href="#">Health on Apple Watch</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p>More ways to shop: <a href="#">Find an Apple Store</a> or <a href="#">other retailer</a> near you. Or call 1-800-MY-APPLE.</p>
+        <div class="footer-legal">
+          <p>Copyright &copy; 2025 Apple Inc. All rights reserved.</p>
+          <div class="footer-legal-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Use</a>
+            <a href="#">Sales and Refunds</a>
+            <a href="#">Legal</a>
+            <a href="#">Site Map</a>
+          </div>
+          <p class="footer-locale">United States</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
